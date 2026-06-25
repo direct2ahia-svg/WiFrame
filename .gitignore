@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+.pnpm-store/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+*.code-workspace
+
+# Copilot checkpoint folder can be committed if desired, but ignore workspace storage
+.copilot/workspace*
